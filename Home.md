@@ -5,4 +5,6 @@ Welcome to the henahena wiki!
 * 2 : Co voiturage
 * 3 : Musée
 
-# Evenements
+# Améliorations
+
+Pour les lieux, on peut créer un moulinette qui importe le fichier csv, et ajoute tout ça dans la base de données
